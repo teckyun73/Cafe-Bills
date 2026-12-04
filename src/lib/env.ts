@@ -17,7 +17,7 @@ export function isWebPushConfigured(): boolean {
 }
 
 export function getAllowedEmailDomains(): string[] {
-  const raw = process.env.ALLOWED_EMAIL_DOMAINS || 'company.com,ateccn.co.kr';
+  const raw = process.env.ALLOWED_EMAIL_DOMAINS || 'company.com,ateccn.kr';
   return raw
     .split(',')
     .map((d) => d.trim().toLowerCase().replace(/^@/, ''))

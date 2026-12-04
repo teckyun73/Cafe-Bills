@@ -46,8 +46,8 @@ npx vercel --prod
 
 | 변수명 | 설명 | 비고 |
 | :--- | :--- | :--- |
-| `ALLOWED_EMAIL_DOMAINS` | 가입/로그인 허용 사내 이메일 도메인 (쉼표 구분) | 예: `ateccn.co.kr` |
-| `INITIAL_ADMIN_EMAILS` | 최초 가입 시 `DEPT_ADMIN`(부서 관리자) 자동 부여할 이메일 | 예: `manager@ateccn.co.kr` |
+| `ALLOWED_EMAIL_DOMAINS` | 가입/로그인 허용 사내 이메일 도메인 (쉼표 구분) | 예: `ateccn.kr` |
+| `INITIAL_ADMIN_EMAILS` | 최초 가입 시 `DEPT_ADMIN`(부서 관리자) 자동 부여할 이메일 | 예: `manager@ateccn.kr` |
 | `INITIAL_SUPER_ADMIN_EMAILS` | 최초 가입 시 `SUPER_ADMIN`(총무/재무) 자동 부여할 이메일 | 선택 사항 |
 | `APP_SESSION_SECRET` | 세션 쿠키 서명 키 | `.env.local`에서 복사 |
 | `NEXT_PUBLIC_SUPABASE_URL` | Supabase Project URL | Supabase에서 복사 |
@@ -57,7 +57,7 @@ npx vercel --prod
 | `GEMINI_OCR_MODEL` | 사용할 Gemini 모델명 | 기본값 `gemini-3.5-flash-lite` |
 | `NEXT_PUBLIC_VAPID_PUBLIC_KEY` | Web Push 공개키 | `.env.local`에서 복사 |
 | `VAPID_PRIVATE_KEY` | Web Push 비밀키 (서버 전용) | `.env.local`에서 복사 |
-| `VAPID_SUBJECT` | 관리자 연락 이메일 (`mailto:...`) | 예: `mailto:admin@ateccn.co.kr` |
+| `VAPID_SUBJECT` | 관리자 연락 이메일 (`mailto:...`) | 예: `mailto:admin@ateccn.kr` |
 
 ---
 

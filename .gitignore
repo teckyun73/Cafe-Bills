@@ -1,0 +1,12 @@
+node_modules
+.next
+.vercel
+.env
+.env.local
+.local-data
+sample
+samples
+out
+dist
+*.tsbuildinfo
+next-env.d.ts

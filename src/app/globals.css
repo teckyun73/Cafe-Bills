@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #FAF8F5;
+  --surface: #FFFFFF;
+  --ink-primary: #1C1917;
+  --ink-muted: #78716C;
+  --brand-amber: #B45309;
+  --brand-amber-soft: #FEF3C7;
+}
+
+html,
+body {
+  background-color: var(--bg-cream);
+  color: var(--ink-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

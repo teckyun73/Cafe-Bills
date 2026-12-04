@@ -1,0 +1,18 @@
+{
+  "name": "사내 카페 장부",
+  "short_name": "카페장부",
+  "description": "사내 카페 외상 이용 실시간 현황, 영수증 OCR 자동 등록 및 월말 정산 모바일 웹 앱",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#B45309",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
